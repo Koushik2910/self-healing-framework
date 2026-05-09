@@ -1,0 +1,642 @@
+[
+  {
+    "timestamp": "2026-05-09 16:47:04",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "#user-name",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:47:09",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:47:15",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:55:05",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "input[data-test='username']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:55:11",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:55:16",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:55:25",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:55:34",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:56:20",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "#user-name",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:56:25",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:56:31",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:56:40",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:56:49",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:58:21",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 16:59:25",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "#user-name",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:59:31",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:59:37",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:59:46",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 16:59:55",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:40:12",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-input-broken",
+    "new_selector": "text=Search",
+    "ai_confidence": 0,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:40:17",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-button-broken",
+    "new_selector": "text=Search",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:40:32",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:40:46",
+    "test_name": "test_signup_link",
+    "site": "automationexercise",
+    "old_selector": ".signup-login-broken",
+    "new_selector": "text='Sign up' || text='Log in'",
+    "ai_confidence": 2,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:40:57",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "input[data-test='username']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:41:02",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:41:08",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:41:17",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:41:26",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:44:21",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-input-broken",
+    "new_selector": "text=Search",
+    "ai_confidence": 0,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:44:26",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-button-broken",
+    "new_selector": "text=Search",
+    "ai_confidence": 0,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:44:41",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:44:57",
+    "test_name": "test_signup_link",
+    "site": "automationexercise",
+    "old_selector": ".signup-login-broken",
+    "new_selector": "text='Sign up' || text='Log in'",
+    "ai_confidence": 2,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:45:08",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "input[data-test='username']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:45:13",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:45:19",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:45:28",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:45:37",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:51:18",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-input-broken",
+    "new_selector": "input[type='search']",
+    "ai_confidence": 9,
+    "action": "heal_attempted",
+    "rerun_status": "failed"
+  },
+  {
+    "timestamp": "2026-05-09 18:51:24",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-button-broken",
+    "new_selector": "text=Submit",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:51:40",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:51:55",
+    "test_name": "test_signup_link",
+    "site": "automationexercise",
+    "old_selector": ".signup-login-broken",
+    "new_selector": "text=Signup / Login",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:52:06",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "input[data-test='username']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:52:11",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:52:17",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:52:27",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:52:36",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container > a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:55:32",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-input-broken",
+    "new_selector": "input[type='search']",
+    "ai_confidence": 9,
+    "action": "heal_attempted",
+    "rerun_status": "failed"
+  },
+  {
+    "timestamp": "2026-05-09 18:55:38",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-button-broken",
+    "new_selector": "text=Submit",
+    "ai_confidence": 6,
+    "action": "low_confidence",
+    "rerun_status": "needs_review"
+  },
+  {
+    "timestamp": "2026-05-09 18:55:55",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:12",
+    "test_name": "test_signup_link",
+    "site": "automationexercise",
+    "old_selector": ".signup-login-broken",
+    "new_selector": "text=Signup / Login",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:23",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#user-name-broken",
+    "new_selector": "#user-name",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:28",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#password-broken",
+    "new_selector": "input[data-test='password']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:34",
+    "test_name": "test_login_saucedemo",
+    "site": "saucedemo",
+    "old_selector": "#login-button-broken",
+    "new_selector": "input[data-test='login-button']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:43",
+    "test_name": "test_add_to_cart_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".btn_add_to_cart_broken",
+    "new_selector": "#add-to-cart-sauce-labs-backpack",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:56:52",
+    "test_name": "test_checkout_saucedemo",
+    "site": "saucedemo",
+    "old_selector": ".shopping_cart_link_broken",
+    "new_selector": "#shopping_cart_container > a",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:58:15",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:58:54",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 18:59:20",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:12:10",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:15:49",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:28:14",
+    "test_name": "test_navigate_to_products",
+    "site": "automationexercise",
+    "old_selector": ".products-link-broken",
+    "new_selector": "text=All Products",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:28:29",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-input-broken",
+    "new_selector": "#search_product",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:28:35",
+    "test_name": "test_search_product",
+    "site": "automationexercise",
+    "old_selector": "#search-button-broken",
+    "new_selector": "#submit_search",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  },
+  {
+    "timestamp": "2026-05-09 19:28:49",
+    "test_name": "test_signup_link",
+    "site": "automationexercise",
+    "old_selector": "#email-broken",
+    "new_selector": "input[type='email']",
+    "ai_confidence": 9,
+    "action": "auto_healed",
+    "rerun_status": "passed"
+  }
+]
